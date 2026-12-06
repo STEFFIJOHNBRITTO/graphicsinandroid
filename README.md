@@ -30,8 +30,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to create and design an android application that draws basic graphical primitives on the screen.
-Developed by: THARSHAN.R
-Registeration Number :212223223004
+Developed by: STEFFI J
+Registeration Number :212224220107
 */
 ```
 ## activity_main.xml:
